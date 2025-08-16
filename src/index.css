@@ -1,0 +1,16 @@
+@import url("https://fonts.googleapis.com/css2?family=Lexend:wght@200;300;400;500;900&display=swap");
+@import "tailwindcss";
+
+:root {
+  font-family: "Lexend", sans-serif;
+  --primary-color: #ad00ff;
+  --bg-color: #f2f2f2;
+  --white: #ffffff;
+}
+* {
+  font-family: "Lexend", sans-serif;
+}
+
+.toast {
+  z-index: 9999;
+}
